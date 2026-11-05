@@ -9,7 +9,7 @@ Le scritte dell'interfaccia sono in inglese e sono citate come appaiono.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────┐
-│ 07:42  Day 1 of 1   ⏸  +1 min   Speed ━━━●━━  ×60, a day in 24 min   ▁▃█▃▅▂▃▆▂ │  barra in alto
+│ 07:42  Day 1 of 1   ⏸  +1 min   Speed ━━━●━━  ×60, a day in 24 min  ▁▃█▃▅▂▃▆▂ │  barra in alto
 ├──────────────────────────────────────────────────────────┬──────────────────────────┤
 │                                                          │ Right now                │
 │        l'edificio in sezione                             │ Dispatcher               │
